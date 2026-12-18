@@ -1,9 +1,9 @@
 {
   "bitcoin": {
-    "usd": 44800.0,
+    "usd": 44068.5,
     "open": 44774.6,
-    "close": 44800.0,
-    "daily_change_percent": 0.056728591656880135
+    "close": 44068.5,
+    "daily_change_percent": -1.5770101798787672
   },
-  "last_updated": "2026-12-18 07:17:12 UTC"
+  "last_updated": "2026-12-18 14:00:14 UTC"
 }
